@@ -106,6 +106,8 @@ if __name__ == '__main__':
     open('ado-barre.css', 'w', encoding='utf-8', newline='\n').write(b)
     c = open('ado.css', encoding='utf-8').read()
     c = re.sub(r'/\*decor\*/.*?/\*/decor\*/', lambda m: '/*decor*/' + css() + '/*/decor*/', c, flags=re.S)
+    h = b64('frise-ado.png', 'image/png')  # le motif des barres (peint par NeoDyme/tools/frises-themes.py)
+    c = re.sub(r'/\*frise\*/.*?/\*/frise\*/', lambda m: '/*frise*/html[data-style]{--frise:' + h + ' 0 0/192px 16px repeat-x}/*/frise*/', c, flags=re.S)
     # la police Rampart One (Fontworks, licence SIL OFL 1.1), réduite aux lettres latines, accents, chiffres et cœurs
     font = 'url("data:font/woff2;base64,' + base64.b64encode(open('fonts/RampartOne.woff2', 'rb').read()).decode() + '")'
     c = re.sub(r'/\*font\*/.*?/\*/font\*/', lambda m: "/*font*/@font-face{font-family:'Rampart One';src:" + font + " format('woff2')}/*/font*/", c, flags=re.S)

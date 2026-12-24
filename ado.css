@@ -23,25 +23,25 @@ html[data-style] .label{color:#cfe2ff;text-shadow:0 0 8px rgba(47,107,255,.8)}
 
 /* le titre NeoDex : lettres très grasses penchées, blanc puis bleu, un contour bleu nuit épais, un relief bleu et une lueur ; un petit cœur qui bat.
    Même écriture dans l'onglet de l'accueil et sur le bouton de la barre des tâches (ado-barre.css) */
-html[data-style] :is(h1,.hTitle){font:italic 900 52px/1.1 'Segoe UI Black','Arial Black',system-ui,sans-serif;letter-spacing:-1px;animation:none}
-html[data-style] :is(h1,.hTitle) :is(.neo,.dyme){-webkit-text-stroke:7px #02061a;paint-order:stroke fill;text-shadow:0 5px 0 #1739b8,0 0 22px rgba(47,107,255,.75);filter:none;background:none;animation:none}
-html[data-style] :is(h1,.hTitle) .neo{color:#fff}
-html[data-style] :is(h1,.hTitle) .dyme{color:#4d86ff}
-html[data-style] .wrap :is(h1,.hTitle) .dyme::after{content:'♥';margin-left:.12em;font-size:.5em;color:#ff2d55;-webkit-text-stroke:5px #02061a;vertical-align:.7em;display:inline-block;text-shadow:0 0 12px rgba(255,45,85,.8);animation:adoBeat 1.6s ease-in-out infinite}
+html[data-style] :is(header h1,.hTitle){font:italic 900 52px/1.1 'Segoe UI Black','Arial Black',system-ui,sans-serif;letter-spacing:-1px;animation:none}
+html[data-style] :is(header h1,.hTitle) :is(.neo,.dyme){-webkit-text-stroke:7px #02061a;paint-order:stroke fill;text-shadow:0 5px 0 #1739b8,0 0 22px rgba(47,107,255,.75);filter:none;background:none;animation:none}
+html[data-style] :is(header h1,.hTitle) .neo{color:#fff}
+html[data-style] :is(header h1,.hTitle) .dyme{color:#4d86ff}
+html[data-style] .wrap :is(header h1,.hTitle) .dyme::after{content:'♥';margin-left:.12em;font-size:.5em;color:#ff2d55;-webkit-text-stroke:5px #02061a;vertical-align:.7em;display:inline-block;text-shadow:0 0 12px rgba(255,45,85,.8);animation:adoBeat 1.6s ease-in-out infinite}
 html[data-style] #bHomeTab .hTitle{font-size:44px} html[data-style] #bHomeTab .hTitle :is(.neo,.dyme){-webkit-text-stroke:6px #02061a;text-shadow:0 4px 0 #1739b8}
 @keyframes adoBeat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
-@media (prefers-reduced-motion:reduce){html[data-style] .wrap :is(h1,.hTitle) .dyme::after{animation:none}}
+@media (prefers-reduced-motion:reduce){html[data-style] .wrap :is(header h1,.hTitle) .dyme::after{animation:none}}
 html[data-style] #time{font-family:'Rampart One',sans-serif;color:#e6edff;text-shadow:0 0 12px rgba(47,107,255,.9)}
 
 /* la barre des onglets : du bleu nuit au noir, un liseré bleu-rouge qui luit dessous ; l'onglet ouvert s'éclaire par le haut */
-html[data-style] body #tabstrip,html[data-style] .bBar{background:linear-gradient(180deg,#0c1640,#03050b);border-bottom:0;box-shadow:0 2px 0 -0px #2f6bff,0 3px 16px rgba(47,107,255,.5)}
+html[data-style] body #tabstrip,html[data-style] .bBar{--barF:linear-gradient(180deg,#0c1640,#03050b);background:linear-gradient(180deg,#0c1640,#03050b);border-bottom:0;box-shadow:0 2px 0 -0px #2f6bff,0 3px 16px rgba(47,107,255,.5)}
 html[data-style] body #tabstrip::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:2px;background:linear-gradient(90deg,#2f6bff,#ff2d55 50%,#2f6bff);pointer-events:none}
 html[data-style] .btab{color:#9cc4ff;border-right:1px solid rgba(47,107,255,.25);clip-path:none}
 html[data-style] .btab:hover{background:rgba(47,107,255,.14);color:#fff}
 html[data-style] .btab.on,html[data-style] #bHomeTab.on{background:linear-gradient(180deg,rgba(77,134,255,.45),rgba(3,5,11,.6));color:#fff;box-shadow:inset 0 2px 0 #9cc4ff,inset 0 -2px 0 #ff2d55}
 
 /* la barre de gauche : bleu nuit, bord qui luit ; des icônes arrondies, sans coins coupés (les pastilles de notifications ne sont plus rognées) */
-html[data-style] body.dockOn #dock{background:linear-gradient(90deg,#03050b,#0b1438);box-shadow:inset -2px 0 0 #2f6bff,4px 0 18px rgba(47,107,255,.35)}
+html[data-style] body.dockOn #dock{--barF:linear-gradient(90deg,#03050b,#0b1438);background:linear-gradient(90deg,#03050b,#0b1438);box-shadow:inset -2px 0 0 #2f6bff,4px 0 18px rgba(47,107,255,.35)}
 html[data-style] #dock .dkI{clip-path:none;border-radius:10px;--fill:rgba(47,107,255,.1);box-shadow:0 0 0 1px rgba(156,196,255,.28);transition:box-shadow .15s,transform .15s}
 html[data-style] #dock .dkI:hover{box-shadow:0 0 0 2px #4d86ff,0 0 14px rgba(47,107,255,.7);transform:translateX(2px)}
 html[data-style] #dock .dkI.on{box-shadow:0 0 0 2px #9cc4ff,0 0 14px rgba(47,107,255,.8)}
@@ -70,3 +70,5 @@ html[data-style] .tab:hover{color:#fff}
 /* les barres de défilement */
 html[data-style] ::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#4d86ff,#1739b8);border-radius:6px}
 html[data-style] ::-webkit-scrollbar-track{background:rgba(3,5,11,.6)}
+/* le liseré de roses des barres */
+/*frise*/html[data-style]{--frise:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAICAYAAAAGP/oPAAAAdklEQVR42mPUj7/xn2EUDBhgJEeTfvZ/eKRdnMrISAuH/dcN/c94eTVNzB5M7mcix/HbmxgYciMxPTMUwGBzPxM5mrZdZ2Dw0qRx1qRR6h8O7mfQz/7/Xz/7/38xkzlDsv4Y6u5nYGBgYBjSjh8G7h8Fo2B4AACqxjm+9PB4+AAAAABJRU5ErkJggg==") 0 0/192px 16px repeat-x}/*/frise*/
