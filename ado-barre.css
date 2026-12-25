@@ -1,3 +1,8 @@
+/* style cyber, sorti de NeoDex en 3.6.1 */
+[data-style=cyber] body{--barF:rgb(var(--d8))}
+[data-style=cyber] body::before{height:2px;background:var(--magenta);box-shadow:0 0 12px rgba(var(--mgr),.6)}
+[data-style=cyber] #start{clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+/* fin du style cyber */
 /* Thème Ado : la barre des tâches (fenêtre à part, reçoit ce fichier en plus du style cyber) */
 /* un dégradé bleu nuit vers le noir, un liseré bleu-rouge qui luit en haut */
 html[data-style] body{background:linear-gradient(180deg,#0c1640,#03050b 70%)}
