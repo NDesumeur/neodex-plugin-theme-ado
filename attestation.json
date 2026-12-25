@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themeado",
   "repo": "NDesumeur/neodex-plugin-theme-ado",
-  "version": "1.0.2",
-  "sha256": "06defdb8addb7220bc3fac6e08fd18271a0c0374026cb93f9e7585693362baab",
-  "approvedAt": "2026-12-24T18:59:37.200Z",
+  "version": "1.1.0",
+  "sha256": "a4cb28b98d17219b41ac4f3e17d04bc5ea52105caf1de499aaea747b21293a23",
+  "approvedAt": "2026-12-25T02:28:41.656Z",
   "neobase": ">=4.1.0",
-  "signature": "Zrpx70AAmeMpzm7ChK2/k15Ln5iKDei6iABe0+pzFZ6n+RnJMdnNQqrvPCSHuA6TrQxaoUttKCqoS1mIl2uGBQ=="
+  "signature": "BFcp5JnukQtgmV4jnFXc4cWZO87KHMC64NOr0445a1ld6Pw8jr7QAdBN07p+b5uF3iZjTWCPsA97ZPe1TsigBA=="
 }
